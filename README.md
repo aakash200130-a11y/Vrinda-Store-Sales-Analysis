@@ -37,7 +37,7 @@ This project focuses on analyzing Vrinda Store sales data using Microsoft Excel.
 - Approximately 92% of orders were delivered.
 
 ## Project Files
-- Vrinda_Store_Interactive_Dashboard.xlsx – Excel dashboard, summary and raw data.
+- Vrinda Store Data Analysis.xlsx – Excel dashboard, summary and raw data.
 
 ## Conclusion
 This project helped me understand how Excel can be used to analyze sales data, identify business trends, and present meaningful insights through visual dashboards.
