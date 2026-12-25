@@ -42,6 +42,12 @@ This project focuses on analyzing Vrinda Store sales data using Microsoft Excel.
 ## Conclusion
 This project helped me understand how Excel can be used to analyze sales data, identify business trends, and present meaningful insights through visual dashboards.
 
+## Dashboard Preview
+-[Vrinda Store Dashboard](dashboard.png)
+
 **Created by:** Aakash  
 **Project Type:** Data Analytics  
 **Tool:** Microsoft Excel
+
+
+
